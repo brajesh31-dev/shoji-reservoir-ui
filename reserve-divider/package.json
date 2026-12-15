@@ -1,0 +1,28 @@
+{
+  "name": "@brajesh31-dev/shoji-reservoir-ui-reserve-divider",
+  "version": "1.0.0",
+  "description": "Conserve 100 liters across two compartments while honoring independent minimum reserves.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/shoji-reservoir-ui.git",
+    "directory": "reserve-divider"
+  },
+  "exports": {
+    ".": "./reserve-divider.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "reserve-divider.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
