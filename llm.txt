@@ -1,0 +1,7 @@
+# Shoji Reservoir UI
+
+Three independently usable water instrument examples.
+
+- [Reserve Divider](reserve-divider/README.md): Conserve 100 liters across two compartments while honoring independent minimum reserves.
+- [Rain Yield](rain-yield/README.md): Estimate a captured volume from rainfall, area, and efficiency.
+- [Overflow Memory](overflow-memory/README.md): Adjust a simulated alarm with separate trigger and clear thresholds.
