@@ -1,0 +1,42 @@
+{
+  "name": "@brajesh31-dev/shoji-reservoir-ui",
+  "version": "1.0.0",
+  "description": "Illustrative rainwater controls on layered paper panels",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/shoji-reservoir-ui.git"
+  },
+  "exports": {
+    ".": "./shoji-reservoir-ui.js",
+    "./reserve-divider": "./reserve-divider/reserve-divider.js",
+    "./rain-yield": "./rain-yield/rain-yield.js",
+    "./overflow-memory": "./overflow-memory/overflow-memory.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  },
+  "scripts": {
+    "test": "node --test tests/contracts.test.mjs",
+    "build": "node tools/build.mjs",
+    "test:packages": "node tools/verify-packages.mjs",
+    "test:browser": "node tools/browser-test.mjs"
+  },
+  "files": [
+    "shoji-reservoir-ui.js",
+    "README.md",
+    "LICENSE",
+    "reserve-divider/reserve-divider.js",
+    "rain-yield/rain-yield.js",
+    "overflow-memory/overflow-memory.js"
+  ]
+}
