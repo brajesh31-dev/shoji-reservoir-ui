@@ -9,6 +9,7 @@
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/shoji-reservoir-ui.git"
   },
+  "homepage": "https://brajesh31-dev.github.io/shoji-reservoir-ui/",
   "exports": {
     ".": "./shoji-reservoir-ui.js",
     "./reserve-divider": "./reserve-divider/reserve-divider.js",
@@ -35,6 +36,7 @@
     "shoji-reservoir-ui.js",
     "README.md",
     "LICENSE",
+    "NOTICE",
     "reserve-divider/reserve-divider.js",
     "rain-yield/rain-yield.js",
     "overflow-memory/overflow-memory.js"
