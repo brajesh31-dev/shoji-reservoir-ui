@@ -1,0 +1,28 @@
+{
+  "name": "@brajesh31-dev/shoji-reservoir-ui-overflow-memory",
+  "version": "1.0.0",
+  "description": "Adjust a simulated alarm with separate trigger and clear thresholds.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/shoji-reservoir-ui.git",
+    "directory": "overflow-memory"
+  },
+  "exports": {
+    ".": "./overflow-memory.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "overflow-memory.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
